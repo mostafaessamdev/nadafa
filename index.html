@@ -196,7 +196,7 @@ function renderGrid(){
     ${DAYS.map((d,i)=>{
       const on=c.days.includes(i), done=state.done[key(c.id,i)];
       if(!on)return '<td><span class="cell off">·</span></td>';
-      return `<td><button class="cell ${done?'done':'on'}" data-visit="${c.id}|${i}" type="button">${done?'✓':d.slice(0,3)}</button></td>`;
+      return `<td><button class="cell ${done?'done':'on'}" data-visit="${c.id}|${i}" type="button" title="${d}">${done?'✓':'•'}</button></td>`;
     }).join('')}
   </tr>`).join('')}</tbody>`;
 }
